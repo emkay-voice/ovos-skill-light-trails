@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Light Trails",
+  "description": "A light-bike game by voice: ride a light bike that leaves a wall of light behind it, against one to three bots, and turn in time - left and right, by voice. It keeps on going. Three rounds win the game. Say \"play Light Trails\".",
+  "examples": [
+    "play Light Trails",
+    "left",
+    "right",
+    "left left",
+    "faster",
+    "what's the score",
+    "pause",
+    "stop playing"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "arcade",
+    "kids"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

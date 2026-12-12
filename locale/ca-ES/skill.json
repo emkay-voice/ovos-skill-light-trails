@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Rastres de llum",
+  "description": "Un joc de motos de llum amb la veu: condueix una moto que deixa un mur de llum al darrere, contra un a tres robots, i gira a temps: esquerra i dreta, amb la veu. No s'atura mai. Tres rondes guanyen la partida. Digues «juga a Rastres de llum».",
+  "examples": [
+    "juga a Rastres de llum",
+    "esquerra",
+    "dreta",
+    "esquerra esquerra",
+    "més ràpid",
+    "com va el marcador",
+    "pausa",
+    "deixa de jugar"
+  ],
+  "tags": [
+    "emkay",
+    "joc",
+    "arcade",
+    "infants"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

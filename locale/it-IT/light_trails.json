@@ -1,0 +1,83 @@
+{
+ "title": "Scie di luce",
+ "names": [
+  "scie di luce",
+  "scia di luce",
+  "moto di luce",
+  "il gioco delle moto di luce"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "sinistra",
+   "a sinistra",
+   "gira a sinistra",
+   "vai a sinistra"
+  ],
+  "right": [
+   "destra",
+   "a destra",
+   "gira a destra",
+   "vai a destra"
+  ]
+ },
+ "quit": [
+  "smetti di giocare",
+  "ferma il gioco",
+  "voglio smettere",
+  "esci dal gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "nuova partita",
+  "da capo"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo fare"
+ ],
+ "score": [
+  "punteggio",
+  "come siamo messi",
+  "chi vince",
+  "il punteggio"
+ ],
+ "faster": [
+  "più veloce",
+  "accelera"
+ ],
+ "slower": [
+  "più piano",
+  "rallenta"
+ ],
+ "say": {
+  "intro": "Benvenuto in Scie di luce! Guidi una moto di luce che si lascia dietro un muro di luce – e anche i robot. Di' sinistra o destra per girare: la sinistra e la destra della moto. Non andare contro un muro o una scia, e di' la svolta un po' prima di arrivarci. L'ultimo che corre ancora vince il round, e tre round vincono la partita.",
+  "welcome_back": "Bentornato in Scie di luce.",
+  "ready": "Pronti, partenza, via!",
+  "round_start": "Round {round}.",
+  "round_you": "Hai vinto il round!",
+  "round_bot": "{name} ha vinto il round.",
+  "round_draw": "Tutti si sono schiantati: pareggio.",
+  "won_you": "Sono tre round: hai vinto la partita! Bella guida!",
+  "won_bot": "{name} ha vinto tre round e la partita. Riprova!",
+  "standing": "Il punteggio: {standing}.",
+  "again": "Di' gioca a Scie di luce per giocare ancora.",
+  "help": "Di' sinistra o destra per girare: la sinistra e la destra della moto. Dillo un po' prima: le svolte aspettano in coda. Di' sinistra sinistra per tornare indietro. Puoi anche dire più veloce o più piano, pausa, o smetti di giocare.",
+  "bye": "La tua partita è salvata. Di' gioca a Scie di luce per continuare.",
+  "faster": "Più veloce.",
+  "slower": "Più piano.",
+  "warning": "Muro davanti! Più spazio {side}.",
+  "side_left": "a sinistra",
+  "side_right": "a destra",
+  "you": "Tu",
+  "and": "e",
+  "hud_round": "ROUND",
+  "hud_ready": "PRONTI",
+  "hud_pause": "PAUSA"
+ }
+}

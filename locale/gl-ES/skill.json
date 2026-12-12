@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Rastros de luz",
+  "description": "Un xogo de motos de luz coa voz: conduce unha moto que deixa un muro de luz detrás, contra un a tres robots, e xira a tempo: esquerda e dereita, coa voz. Non para nunca. Tres roldas gañan a partida. Di «xoga a Rastros de luz».",
+  "examples": [
+    "xoga a Rastros de luz",
+    "esquerda",
+    "dereita",
+    "esquerda esquerda",
+    "máis rápido",
+    "como vai o marcador",
+    "pausa",
+    "deixa de xogar"
+  ],
+  "tags": [
+    "emkay",
+    "xogo",
+    "arcade",
+    "nenos"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

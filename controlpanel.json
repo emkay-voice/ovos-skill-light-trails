@@ -1,0 +1,70 @@
+{
+ "controlpanel": 1,
+ "id": "light_trails",
+ "title": "light_trails.title",
+ "group": "games",
+ "groups": [
+  {
+   "id": "games",
+   "title": {
+    "key": "nav.group.games",
+    "label": "Games"
+   },
+   "order": 7,
+   "level": "everyday"
+  }
+ ],
+ "icon": "controlpanel.svg",
+ "bus": "ovos.light_trails.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "light_trails.intro"
+  },
+  {
+   "type": "status",
+   "heading": "light_trails.game",
+   "query": "ovos.light_trails.status",
+   "refresh": 10,
+   "rows": [
+    {"text": "light_trails.none", "when": "!saved"},
+    {"text": "light_trails.playing", "when": "playing"},
+    {"label": "light_trails.standing", "value": "{standing}", "when": "saved"}
+   ],
+   "actions": [
+    {"label": "light_trails.play", "send": "ovos.light_trails.start", "done": "light_trails.started", "when": "!playing"},
+    {"label": "light_trails.reset", "send": "ovos.light_trails.reset", "done": "light_trails.was_reset",
+     "when": "saved", "confirm": "light_trails.confirm_reset"},
+    {"label": "light_trails.stop", "send": "ovos.light_trails.stop", "when": "playing"}
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "light_trails.settings",
+   "save": {"settings": true},
+   "fields": [
+    {"name": "speed", "label": "light_trails.speed", "hint": "light_trails.speed.hint", "type": "select", "default": "normal",
+     "options": [{"value": "slow", "label": "light_trails.speed_slow"},
+                 {"value": "normal", "label": "light_trails.speed_normal"},
+                 {"value": "fast", "label": "light_trails.speed_fast"}]},
+    {"name": "bots", "label": "light_trails.bots", "type": "select", "default": 2,
+     "options": [{"value": 1, "label": "1"}, {"value": 2, "label": "2"}, {"value": 3, "label": "3"}]},
+    {"name": "level", "label": "light_trails.level", "type": "select", "default": "normal",
+     "options": [{"value": "easy", "label": "light_trails.level_easy"},
+                 {"value": "normal", "label": "light_trails.level_normal"},
+                 {"value": "hard", "label": "light_trails.level_hard"}]},
+    {"name": "pictures", "label": "light_trails.pictures", "type": "checkbox", "default": true},
+    {"name": "spoken_warnings", "label": "light_trails.spoken_warnings", "hint": "light_trails.spoken_warnings.hint",
+     "type": "checkbox", "default": false},
+    {"name": "music", "label": "light_trails.music", "hint": "light_trails.music_hint", "type": "checkbox", "default": true},
+    {"name": "music_volume", "label": "light_trails.music_volume", "type": "slider", "default": 20, "min": 5, "max": 100, "step": 5},
+    {"name": "listen_during_music", "label": "light_trails.listen_during_music", "hint": "light_trails.listen_during_music.hint",
+     "type": "checkbox", "default": true},
+    {"name": "layout", "label": "light_trails.layout", "type": "select", "default": "auto",
+     "options": [{"value": "auto", "label": "light_trails.layout_auto"},
+                 {"value": "portrait", "label": "light_trails.layout_portrait"},
+                 {"value": "landscape", "label": "light_trails.layout_landscape"}]}
+   ]
+  }
+ ]
+}

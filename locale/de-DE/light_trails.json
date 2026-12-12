@@ -1,0 +1,84 @@
+{
+ "title": "Lichtspuren",
+ "names": [
+  "lichtspuren",
+  "licht spuren",
+  "lichträder",
+  "das lichtradspiel"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "links",
+   "nach links",
+   "biege links ab",
+   "links abbiegen"
+  ],
+  "right": [
+   "rechts",
+   "nach rechts",
+   "biege rechts ab",
+   "rechts abbiegen"
+  ]
+ },
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "beende das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neues spiel",
+  "neu anfangen",
+  "neu"
+ ],
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was soll ich tun"
+ ],
+ "score": [
+  "spielstand",
+  "wie steht es",
+  "wer führt",
+  "stand"
+ ],
+ "faster": [
+  "schneller",
+  "mehr tempo"
+ ],
+ "slower": [
+  "langsamer",
+  "weniger tempo"
+ ],
+ "say": {
+  "intro": "Willkommen bei Lichtspuren! Du fährst ein Lichtrad, das eine Wand aus Licht hinter sich herzieht – die Roboter auch. Sag links oder rechts zum Abbiegen: links und rechts vom Rad aus. Fahr nicht in eine Wand oder eine Spur, und sag die Kurve ein bisschen vorher. Wer als Letzter fährt, gewinnt die Runde, und drei Runden gewinnen das Spiel.",
+  "welcome_back": "Willkommen zurück bei Lichtspuren.",
+  "ready": "Auf die Plätze, fertig, los!",
+  "round_start": "Runde {round}.",
+  "round_you": "Du hast die Runde gewonnen!",
+  "round_bot": "{name} hat die Runde gewonnen.",
+  "round_draw": "Alle sind gecrasht – unentschieden.",
+  "won_you": "Das sind drei Runden – du hast das Spiel gewonnen! Toll gefahren!",
+  "won_bot": "{name} hat drei Runden und das Spiel gewonnen. Versuch es noch mal!",
+  "standing": "Der Stand: {standing}.",
+  "again": "Sag spiel Lichtspuren, um noch mal zu spielen.",
+  "help": "Sag links oder rechts zum Abbiegen – links und rechts vom Rad aus. Sag es etwas früher: die Kurven warten in einer Reihe. Sag links links, um umzudrehen. Du kannst auch schneller oder langsamer sagen, Pause, oder hör auf zu spielen.",
+  "bye": "Dein Spiel ist gespeichert. Sag spiel Lichtspuren, um weiterzuspielen.",
+  "faster": "Schneller.",
+  "slower": "Langsamer.",
+  "warning": "Wand voraus! Mehr Platz {side}.",
+  "side_left": "links",
+  "side_right": "rechts",
+  "you": "Du",
+  "and": "und",
+  "hud_round": "RUNDE",
+  "hud_ready": "BEREIT",
+  "hud_pause": "PAUSE"
+ }
+}

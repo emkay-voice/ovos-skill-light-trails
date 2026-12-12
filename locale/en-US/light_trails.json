@@ -1,0 +1,85 @@
+{
+ "title": "Light Trails",
+ "names": [
+  "light trails",
+  "light trail",
+  "light bikes",
+  "the light bike game"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "left",
+   "turn left",
+   "go left",
+   "to the left"
+  ],
+  "right": [
+   "right",
+   "turn right",
+   "go right",
+   "to the right"
+  ]
+ },
+ "quit": [
+  "stop playing",
+  "stop the game",
+  "i want to stop",
+  "quit the game",
+  "end the game"
+ ],
+ "restart": [
+  "start over",
+  "new game",
+  "from the beginning",
+  "over"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what do i do"
+ ],
+ "score": [
+  "score",
+  "what's the score",
+  "who is winning",
+  "standing"
+ ],
+ "faster": [
+  "faster",
+  "speed up"
+ ],
+ "slower": [
+  "slower",
+  "slow down"
+ ],
+ "say": {
+  "intro": "Welcome to Light Trails! You ride a light bike that leaves a wall of light behind it - and so do the bots. Say left or right to turn: the bike's own left and right. Don't ride into a wall or a trail, and say your turn a little before you get there. The last one riding wins the round, and three rounds win the game.",
+  "welcome_back": "Welcome back to Light Trails.",
+  "ready": "Ready, set, go!",
+  "round_start": "Round {round}.",
+  "round_you": "You won the round!",
+  "round_bot": "{name} won the round.",
+  "round_draw": "Everyone crashed - a draw.",
+  "won_you": "That's three rounds - you won the game! Great riding!",
+  "won_bot": "{name} has won three rounds and the game. Try again!",
+  "standing": "The score: {standing}.",
+  "again": "Say play Light Trails to play again.",
+  "help": "Say left or right to turn - the bike's own left and right. Say it a little early: turns wait in a queue. Say left left to turn around. You can also say faster or slower, pause, or stop playing.",
+  "bye": "Your game is saved. Say play Light Trails to carry on.",
+  "faster": "Faster.",
+  "slower": "Slower.",
+  "warning": "Wall ahead! More room {side}.",
+  "side_left": "to the left",
+  "side_right": "to the right",
+  "you": "You",
+  "and": "and",
+  "hud_round": "ROUND",
+  "hud_ready": "READY",
+  "hud_pause": "PAUSE"
+ }
+}

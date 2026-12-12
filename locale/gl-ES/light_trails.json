@@ -1,0 +1,84 @@
+{
+ "title": "Rastros de luz",
+ "names": [
+  "rastros de luz",
+  "rastro de luz",
+  "motos de luz",
+  "o xogo das motos de luz"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "esquerda",
+   "á esquerda",
+   "xira á esquerda",
+   "vai á esquerda"
+  ],
+  "right": [
+   "dereita",
+   "á dereita",
+   "xira á dereita",
+   "vai á dereita"
+  ]
+ },
+ "quit": [
+  "deixa de xogar",
+  "para o xogo",
+  "quero parar",
+  "remata o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "partida nova",
+  "desde o principio",
+  "de novo"
+ ],
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que facer"
+ ],
+ "score": [
+  "marcador",
+  "como vai o marcador",
+  "quen gaña",
+  "o marcador"
+ ],
+ "faster": [
+  "máis rápido",
+  "acelera"
+ ],
+ "slower": [
+  "máis amodo",
+  "frea"
+ ],
+ "say": {
+  "intro": "Benvido a Rastros de luz! Conduces unha moto de luz que deixa un muro de luz detrás – e os robots tamén. Di esquerda ou dereita para xirar: a esquerda e a dereita da moto. Non choques cun muro nin cun rastro, e di o xiro un pouco antes de chegar. O último que segue rodando gaña a rolda, e tres roldas gañan a partida.",
+  "welcome_back": "Benvido de novo a Rastros de luz.",
+  "ready": "Preparados, listos, xa!",
+  "round_start": "Rolda {round}.",
+  "round_you": "Gañaches a rolda!",
+  "round_bot": "{name} gañou a rolda.",
+  "round_draw": "Todos chocaron: empate.",
+  "won_you": "Son tres roldas: gañaches a partida! Moi ben conducido!",
+  "won_bot": "{name} gañou tres roldas e a partida. Téntao outra vez!",
+  "standing": "O marcador: {standing}.",
+  "again": "Di xoga a Rastros de luz para xogar outra vez.",
+  "help": "Di esquerda ou dereita para xirar: a esquerda e a dereita da moto. Dio un pouco antes: os xiros agardan na cola. Di esquerda esquerda para dar a volta. Tamén podes dicir máis rápido ou máis amodo, pausa, ou deixa de xogar.",
+  "bye": "A túa partida está gardada. Di xoga a Rastros de luz para continuar.",
+  "faster": "Máis rápido.",
+  "slower": "Máis amodo.",
+  "warning": "Muro diante! Máis sitio {side}.",
+  "side_left": "á esquerda",
+  "side_right": "á dereita",
+  "you": "Ti",
+  "and": "e",
+  "hud_round": "ROLDA",
+  "hud_ready": "LISTOS",
+  "hud_pause": "PAUSA"
+ }
+}

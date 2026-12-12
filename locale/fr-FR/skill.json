@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Traînées de lumière",
+  "description": "Un jeu de motos de lumière à la voix : conduis une moto qui laisse un mur de lumière derrière elle, contre un à trois robots, et tourne à temps – gauche et droite, à la voix. Ça roule tout le temps. Trois manches gagnent la partie. Dis « joue à Traînées de lumière ».",
+  "examples": [
+    "joue à Traînées de lumière",
+    "gauche",
+    "droite",
+    "gauche gauche",
+    "plus vite",
+    "où en est le score",
+    "pause",
+    "arrête de jouer"
+  ],
+  "tags": [
+    "emkay",
+    "jeu",
+    "arcade",
+    "enfants"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

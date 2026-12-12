@@ -1,0 +1,83 @@
+{
+ "title": "Rastres de llum",
+ "names": [
+  "rastres de llum",
+  "rastre de llum",
+  "motos de llum",
+  "el joc de les motos de llum"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "esquerra",
+   "a l'esquerra",
+   "gira a l'esquerra",
+   "ves a l'esquerra"
+  ],
+  "right": [
+   "dreta",
+   "a la dreta",
+   "gira a la dreta",
+   "ves a la dreta"
+  ]
+ },
+ "quit": [
+  "deixa de jugar",
+  "atura el joc",
+  "vull parar",
+  "acaba el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "partida nova",
+  "des del principi"
+ ],
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de fer"
+ ],
+ "score": [
+  "marcador",
+  "com va el marcador",
+  "qui guanya",
+  "el marcador"
+ ],
+ "faster": [
+  "més ràpid",
+  "accelera"
+ ],
+ "slower": [
+  "més a poc a poc",
+  "frena"
+ ],
+ "say": {
+  "intro": "Benvingut a Rastres de llum! Condueixes una moto de llum que deixa un mur de llum al darrere – i els robots també. Digues esquerra o dreta per girar: l'esquerra i la dreta de la moto. No xoquis amb un mur ni amb un rastre, i digues el gir una mica abans d'arribar-hi. L'últim que continua rodant guanya la ronda, i tres rondes guanyen la partida.",
+  "welcome_back": "Benvingut de nou a Rastres de llum.",
+  "ready": "Preparats, llestos, ja!",
+  "round_start": "Ronda {round}.",
+  "round_you": "Has guanyat la ronda!",
+  "round_bot": "{name} ha guanyat la ronda.",
+  "round_draw": "Tothom ha xocat: empat.",
+  "won_you": "Són tres rondes: has guanyat la partida! Molt ben conduït!",
+  "won_bot": "{name} ha guanyat tres rondes i la partida. Torna-ho a provar!",
+  "standing": "El marcador: {standing}.",
+  "again": "Digues juga a Rastres de llum per tornar a jugar.",
+  "help": "Digues esquerra o dreta per girar: l'esquerra i la dreta de la moto. Digues-ho una mica abans: els girs esperen en cua. Digues esquerra esquerra per fer mitja volta. També pots dir més ràpid o més a poc a poc, pausa, o deixa de jugar.",
+  "bye": "La teva partida està desada. Digues juga a Rastres de llum per continuar.",
+  "faster": "Més ràpid.",
+  "slower": "Més a poc a poc.",
+  "warning": "Mur al davant! Més lloc {side}.",
+  "side_left": "a l'esquerra",
+  "side_right": "a la dreta",
+  "you": "Tu",
+  "and": "i",
+  "hud_round": "RONDA",
+  "hud_ready": "LLESTOS",
+  "hud_pause": "PAUSA"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Lysspor",
+  "description": "Et lyssykkelspill med stemmen: kjør en lyssykkel som trekker en vegg av lys etter seg, mot én til tre roboter, og sving i tide – venstre og høyre, med stemmen. Det går hele tiden. Tre runder vinner spillet. Si «spill Lysspor».",
+  "examples": [
+    "spill Lysspor",
+    "venstre",
+    "høyre",
+    "venstre venstre",
+    "fortere",
+    "hvordan står det",
+    "pause",
+    "stopp spillet"
+  ],
+  "tags": [
+    "emkay",
+    "spill",
+    "arkade",
+    "barn"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

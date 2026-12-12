@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ljusspår",
+  "description": "Ett ljuscykelspel med rösten: kör en ljuscykel som drar en vägg av ljus efter sig, mot en till tre robotar, och sväng i tid – vänster och höger, med rösten. Det går hela tiden. Tre rundor vinner spelet. Säg ”spela Ljusspår”.",
+  "examples": [
+    "spela Ljusspår",
+    "vänster",
+    "höger",
+    "vänster vänster",
+    "snabbare",
+    "hur står det",
+    "paus",
+    "sluta spela"
+  ],
+  "tags": [
+    "emkay",
+    "spel",
+    "arkad",
+    "barn"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

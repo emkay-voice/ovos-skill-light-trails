@@ -1,0 +1,83 @@
+{
+ "title": "Ljusspår",
+ "names": [
+  "ljusspår",
+  "ljus spår",
+  "ljuscyklar",
+  "ljuscykelspelet"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "vänster",
+   "sväng vänster",
+   "sväng till vänster",
+   "åt vänster"
+  ],
+  "right": [
+   "höger",
+   "sväng höger",
+   "sväng till höger",
+   "åt höger"
+  ]
+ },
+ "quit": [
+  "sluta spela",
+  "stoppa spelet",
+  "jag vill sluta",
+  "avsluta spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag göra"
+ ],
+ "score": [
+  "ställningen",
+  "hur står det",
+  "vem leder",
+  "ställning"
+ ],
+ "faster": [
+  "snabbare",
+  "öka farten"
+ ],
+ "slower": [
+  "långsammare",
+  "sakta ner"
+ ],
+ "say": {
+  "intro": "Välkommen till Ljusspår! Du kör en ljuscykel som drar en vägg av ljus efter sig – och det gör robotarna också. Säg vänster eller höger för att svänga: cykelns egen vänster och höger. Kör inte in i en vägg eller ett spår, och säg svängen lite innan du är där. Den sista som kör vinner rundan, och tre rundor vinner spelet.",
+  "welcome_back": "Välkommen tillbaka till Ljusspår.",
+  "ready": "Klara, färdiga, kör!",
+  "round_start": "Runda {round}.",
+  "round_you": "Du vann rundan!",
+  "round_bot": "{name} vann rundan.",
+  "round_draw": "Alla körde ihjäl sig – oavgjort.",
+  "won_you": "Det var tre rundor – du vann spelet! Snyggt kört!",
+  "won_bot": "{name} har vunnit tre rundor och spelet. Försök igen!",
+  "standing": "Ställningen: {standing}.",
+  "again": "Säg spela Ljusspår för att spela igen.",
+  "help": "Säg vänster eller höger för att svänga – cykelns egen vänster och höger. Säg det lite tidigt: svängarna väntar i kö. Säg vänster vänster för att vända. Du kan också säga snabbare eller långsammare, paus eller sluta spela.",
+  "bye": "Ditt spel är sparat. Säg spela Ljusspår för att fortsätta.",
+  "faster": "Snabbare.",
+  "slower": "Långsammare.",
+  "warning": "Vägg framför! Mest plats {side}.",
+  "side_left": "åt vänster",
+  "side_right": "åt höger",
+  "you": "Du",
+  "and": "och",
+  "hud_round": "RUNDA",
+  "hud_ready": "KLAR",
+  "hud_pause": "PAUS"
+ }
+}

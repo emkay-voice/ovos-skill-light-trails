@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Lichtspuren",
+  "description": "Ein Lichtrad-Spiel mit der Stimme: fahr ein Lichtrad, das eine Wand aus Licht hinter sich herzieht, gegen einen bis drei Roboter, und bieg rechtzeitig ab – links und rechts, mit der Stimme. Es läuft die ganze Zeit. Drei Runden gewinnen das Spiel. Sag „spiel Lichtspuren“.",
+  "examples": [
+    "spiel Lichtspuren",
+    "links",
+    "rechts",
+    "links links",
+    "schneller",
+    "wie steht es",
+    "Pause",
+    "hör auf zu spielen"
+  ],
+  "tags": [
+    "emkay",
+    "spiel",
+    "arcade",
+    "kinder"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

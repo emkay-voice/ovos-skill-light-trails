@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Argi arrastoak",
+  "description": "Argi motoen jokoa ahotsarekin: gidatu atzean argizko horma uzten duen moto bat, robot bat edo hiruren aurka, eta biratu garaiz: ezkerrera eta eskuinera, ahotsarekin. Ez da inoiz gelditzen. Hiru txandak irabazten dute jokoa. Esan «jokatu Argi arrastoak».",
+  "examples": [
+    "jokatu Argi arrastoak",
+    "ezkerrera",
+    "eskuinera",
+    "ezkerrera ezkerrera",
+    "azkarrago",
+    "nola doa",
+    "pausa",
+    "utzi jokatzeari"
+  ],
+  "tags": [
+    "emkay",
+    "jokoa",
+    "arcade",
+    "haurrak"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

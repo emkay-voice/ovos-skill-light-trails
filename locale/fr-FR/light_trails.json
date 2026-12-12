@@ -1,0 +1,83 @@
+{
+ "title": "Traînées de lumière",
+ "names": [
+  "traînées de lumière",
+  "traînée de lumière",
+  "motos de lumière",
+  "le jeu des motos de lumière"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "gauche",
+   "à gauche",
+   "tourne à gauche",
+   "va à gauche"
+  ],
+  "right": [
+   "droite",
+   "à droite",
+   "tourne à droite",
+   "va à droite"
+  ]
+ },
+ "quit": [
+  "arrête de jouer",
+  "arrête le jeu",
+  "je veux arrêter",
+  "quitte le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "nouvelle partie",
+  "depuis le début"
+ ],
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu'est ce que je dois faire"
+ ],
+ "score": [
+  "score",
+  "où en est le score",
+  "qui gagne",
+  "le score"
+ ],
+ "faster": [
+  "plus vite",
+  "accélère"
+ ],
+ "slower": [
+  "moins vite",
+  "ralentis"
+ ],
+ "say": {
+  "intro": "Bienvenue dans Traînées de lumière ! Tu conduis une moto de lumière qui laisse un mur de lumière derrière elle – et les robots aussi. Dis gauche ou droite pour tourner : la gauche et la droite de la moto. Ne fonce pas dans un mur ou une traînée, et dis ton virage un peu avant d'y être. Le dernier qui roule gagne la manche, et trois manches gagnent la partie.",
+  "welcome_back": "Bon retour dans Traînées de lumière.",
+  "ready": "À vos marques, prêts, partez !",
+  "round_start": "Manche {round}.",
+  "round_you": "Tu as gagné la manche !",
+  "round_bot": "{name} a gagné la manche.",
+  "round_draw": "Tout le monde s'est écrasé – égalité.",
+  "won_you": "Ça fait trois manches – tu as gagné la partie ! Bravo !",
+  "won_bot": "{name} a gagné trois manches et la partie. Réessaie !",
+  "standing": "Le score : {standing}.",
+  "again": "Dis joue à Traînées de lumière pour rejouer.",
+  "help": "Dis gauche ou droite pour tourner – la gauche et la droite de la moto. Dis-le un peu en avance : les virages attendent dans une file. Dis gauche gauche pour faire demi-tour. Tu peux aussi dire plus vite ou moins vite, pause, ou arrête de jouer.",
+  "bye": "Ta partie est enregistrée. Dis joue à Traînées de lumière pour continuer.",
+  "faster": "Plus vite.",
+  "slower": "Moins vite.",
+  "warning": "Mur devant ! Plus de place {side}.",
+  "side_left": "à gauche",
+  "side_right": "à droite",
+  "you": "Toi",
+  "and": "et",
+  "hud_round": "MANCHE",
+  "hud_ready": "PRÊT",
+  "hud_pause": "PAUSE"
+ }
+}

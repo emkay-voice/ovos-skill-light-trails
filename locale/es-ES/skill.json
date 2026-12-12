@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Estelas de luz",
+  "description": "Un juego de motos de luz con la voz: conduce una moto que deja un muro de luz detrás, contra uno a tres robots, y gira a tiempo: izquierda y derecha, con la voz. No para nunca. Tres rondas ganan la partida. Di «juega a Estelas de luz».",
+  "examples": [
+    "juega a Estelas de luz",
+    "izquierda",
+    "derecha",
+    "izquierda izquierda",
+    "más rápido",
+    "cómo va el marcador",
+    "pausa",
+    "deja de jugar"
+  ],
+  "tags": [
+    "emkay",
+    "juego",
+    "arcade",
+    "niños"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

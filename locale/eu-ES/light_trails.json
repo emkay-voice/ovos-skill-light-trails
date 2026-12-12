@@ -1,0 +1,84 @@
+{
+ "title": "Argi arrastoak",
+ "names": [
+  "argi arrastoak",
+  "argi arrastoa",
+  "argi motoak",
+  "argi moto jokoa"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "ezkerrera",
+   "ezkerra",
+   "biratu ezkerrera",
+   "joan ezkerrera"
+  ],
+  "right": [
+   "eskuinera",
+   "eskuina",
+   "biratu eskuinera",
+   "joan eskuinera"
+  ]
+ },
+ "quit": [
+  "utzi jokatzeari",
+  "gelditu jokoa",
+  "gelditu nahi dut",
+  "amaitu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "joko berria",
+  "hasieratik",
+  "berriro"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer egin behar dut"
+ ],
+ "score": [
+  "markagailua",
+  "nola doa",
+  "nor ari da irabazten",
+  "emaitza"
+ ],
+ "faster": [
+  "azkarrago",
+  "bizkortu"
+ ],
+ "slower": [
+  "motelago",
+  "moteldu"
+ ],
+ "say": {
+  "intro": "Ongi etorri Argi arrastoetara! Argi moto bat gidatzen duzu, atzean argizko horma bat uzten duena – eta robotek ere bai. Esan ezkerrera edo eskuinera biratzeko: motoaren ezkerra eta eskuina. Ez sartu horma edo arrasto batean, eta esan bira iritsi baino lehentxeago. Azkena gidatzen jarraitzen duenak irabazten du txanda, eta hiru txandak jokoa.",
+  "welcome_back": "Ongi etorri berriro Argi arrastoetara.",
+  "ready": "Prest, adi, aurrera!",
+  "round_start": "{round}. txanda.",
+  "round_you": "Txanda irabazi duzu!",
+  "round_bot": "{name}(e)k irabazi du txanda.",
+  "round_draw": "Denek talka egin dute: berdinketa.",
+  "won_you": "Hiru txanda dira: jokoa irabazi duzu! Oso ondo gidatuta!",
+  "won_bot": "{name}(e)k hiru txanda eta jokoa irabazi ditu. Saiatu berriro!",
+  "standing": "Emaitza: {standing}.",
+  "again": "Esan jokatu Argi arrastoak berriro jokatzeko.",
+  "help": "Esan ezkerrera edo eskuinera biratzeko: motoaren ezkerra eta eskuina. Esan lehentxeago: birak ilaran itxaroten dute. Esan ezkerrera ezkerrera buelta emateko. Azkarrago edo motelago, pausa edo utzi jokatzeari ere esan dezakezu.",
+  "bye": "Zure jokoa gordeta dago. Esan jokatu Argi arrastoak jarraitzeko.",
+  "faster": "Azkarrago.",
+  "slower": "Motelago.",
+  "warning": "Horma aurrean! Leku gehiago {side}.",
+  "side_left": "ezkerrera",
+  "side_right": "eskuinera",
+  "you": "Zu",
+  "and": "eta",
+  "hud_round": "TXANDA",
+  "hud_ready": "PREST",
+  "hud_pause": "PAUSA"
+ }
+}

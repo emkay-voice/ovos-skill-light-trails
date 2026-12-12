@@ -1,0 +1,84 @@
+{
+ "title": "Rastros de luz",
+ "names": [
+  "rastros de luz",
+  "rastro de luz",
+  "motos de luz",
+  "o jogo das motos de luz"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "esquerda",
+   "para a esquerda",
+   "vira à esquerda",
+   "vai para a esquerda"
+  ],
+  "right": [
+   "direita",
+   "para a direita",
+   "vira à direita",
+   "vai para a direita"
+  ]
+ },
+ "quit": [
+  "parar de jogar",
+  "para o jogo",
+  "eu quero parar",
+  "sair do jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "jogo novo",
+  "do início",
+  "de novo"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que eu faço"
+ ],
+ "score": [
+  "placar",
+  "como está o placar",
+  "quem está ganhando",
+  "o placar"
+ ],
+ "faster": [
+  "mais rápido",
+  "acelera"
+ ],
+ "slower": [
+  "mais devagar",
+  "trava"
+ ],
+ "say": {
+  "intro": "Bem-vindo a Rastros de luz! Você pilota uma moto de luz que deixa um muro de luz para trás – e os robôs também. Diga esquerda ou direita para virar: a esquerda e a direita da moto. Não bata num muro nem num rastro, e diga a curva um pouco antes de chegar. O último que continua andando ganha a rodada, e três rodadas ganham o jogo.",
+  "welcome_back": "Bem-vindo de volta a Rastros de luz.",
+  "ready": "Preparar, apontar, já!",
+  "round_start": "Rodada {round}.",
+  "round_you": "Você ganhou a rodada!",
+  "round_bot": "{name} ganhou a rodada.",
+  "round_draw": "Todo mundo bateu: empate.",
+  "won_you": "São três rodadas: você ganhou o jogo! Mandou bem!",
+  "won_bot": "{name} ganhou três rodadas e o jogo. Tente de novo!",
+  "standing": "O placar: {standing}.",
+  "again": "Diga jogar Rastros de luz para jogar de novo.",
+  "help": "Diga esquerda ou direita para virar: a esquerda e a direita da moto. Diga um pouco antes: as curvas esperam na fila. Diga esquerda esquerda para dar meia volta. Você também pode dizer mais rápido ou mais devagar, pausa, ou parar de jogar.",
+  "bye": "Seu jogo está salvo. Diga jogar Rastros de luz para continuar.",
+  "faster": "Mais rápido.",
+  "slower": "Mais devagar.",
+  "warning": "Muro à frente! Mais espaço {side}.",
+  "side_left": "para a esquerda",
+  "side_right": "para a direita",
+  "you": "Você",
+  "and": "e",
+  "hud_round": "RODADA",
+  "hud_ready": "PRONTOS",
+  "hud_pause": "PAUSA"
+ }
+}

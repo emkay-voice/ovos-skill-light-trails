@@ -1,0 +1,84 @@
+{
+ "title": "Lichtsporen",
+ "names": [
+  "lichtsporen",
+  "licht sporen",
+  "lichtfietsen",
+  "het lichtfietsspel"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "links",
+   "naar links",
+   "sla links af",
+   "linksaf"
+  ],
+  "right": [
+   "rechts",
+   "naar rechts",
+   "sla rechts af",
+   "rechtsaf"
+  ]
+ },
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "beëindig het spel"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "nieuw spel",
+  "van voren af aan",
+  "opnieuw"
+ ],
+ "help": [
+  "help",
+  "hoe speel ik",
+  "wat moet ik doen"
+ ],
+ "score": [
+  "stand",
+  "hoe staat het",
+  "wie staat voor",
+  "de stand"
+ ],
+ "faster": [
+  "sneller",
+  "meer vaart"
+ ],
+ "slower": [
+  "langzamer",
+  "minder vaart"
+ ],
+ "say": {
+  "intro": "Welkom bij Lichtsporen! Je rijdt op een lichtfiets die een muur van licht achter zich laat – en de robots ook. Zeg links of rechts om af te slaan: links en rechts van de fiets zelf. Rij niet tegen een muur of een spoor, en zeg je bocht net voordat je er bent. Wie als laatste nog rijdt, wint de ronde, en drie rondes winnen het spel.",
+  "welcome_back": "Welkom terug bij Lichtsporen.",
+  "ready": "Klaar voor de start, af!",
+  "round_start": "Ronde {round}.",
+  "round_you": "Jij hebt de ronde gewonnen!",
+  "round_bot": "{name} heeft de ronde gewonnen.",
+  "round_draw": "Iedereen is gecrasht – gelijkspel.",
+  "won_you": "Dat zijn drie rondes – je hebt het spel gewonnen! Goed gereden!",
+  "won_bot": "{name} heeft drie rondes en het spel gewonnen. Probeer het nog eens!",
+  "standing": "De stand: {standing}.",
+  "again": "Zeg speel Lichtsporen om nog eens te spelen.",
+  "help": "Zeg links of rechts om af te slaan – links en rechts van de fiets zelf. Zeg het iets eerder: bochten wachten in een rij. Zeg links links om om te keren. Je kunt ook sneller of langzamer zeggen, pauze, of stop met spelen.",
+  "bye": "Je spel is bewaard. Zeg speel Lichtsporen om verder te gaan.",
+  "faster": "Sneller.",
+  "slower": "Langzamer.",
+  "warning": "Muur vooruit! Meer ruimte {side}.",
+  "side_left": "naar links",
+  "side_right": "naar rechts",
+  "you": "Jij",
+  "and": "en",
+  "hud_round": "RONDE",
+  "hud_ready": "KLAAR",
+  "hud_pause": "PAUZE"
+ }
+}

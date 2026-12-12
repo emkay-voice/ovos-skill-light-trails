@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Scie di luce",
+  "description": "Un gioco di moto di luce con la voce: guida una moto che si lascia dietro un muro di luce, contro da uno a tre robot, e gira in tempo: sinistra e destra, con la voce. Non si ferma mai. Tre round vincono la partita. Di' «gioca a Scie di luce».",
+  "examples": [
+    "gioca a Scie di luce",
+    "sinistra",
+    "destra",
+    "sinistra sinistra",
+    "più veloce",
+    "come siamo messi",
+    "pausa",
+    "smetti di giocare"
+  ],
+  "tags": [
+    "emkay",
+    "gioco",
+    "arcade",
+    "bambini"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

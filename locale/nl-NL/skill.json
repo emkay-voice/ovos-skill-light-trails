@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-light-trails.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-light-trails",
+  "package_name": "ovos-skill-light-trails",
+  "pip_spec": "ovos-skill-light-trails",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Lichtsporen",
+  "description": "Een lichtfietsspel met je stem: rij op een lichtfiets die een muur van licht achter zich laat, tegen een tot drie robots, en sla op tijd af – links en rechts, met je stem. Het gaat steeds door. Drie rondes winnen het spel. Zeg \"speel Lichtsporen\".",
+  "examples": [
+    "speel Lichtsporen",
+    "links",
+    "rechts",
+    "links links",
+    "sneller",
+    "hoe staat het",
+    "pauze",
+    "stop met spelen"
+  ],
+  "tags": [
+    "emkay",
+    "spel",
+    "arcade",
+    "kinderen"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-light-trails/main/icon.png"
+}

@@ -1,0 +1,84 @@
+{
+ "title": "Estelas de luz",
+ "names": [
+  "estelas de luz",
+  "estela de luz",
+  "motos de luz",
+  "el juego de las motos de luz"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "izquierda",
+   "a la izquierda",
+   "gira a la izquierda",
+   "ve a la izquierda"
+  ],
+  "right": [
+   "derecha",
+   "a la derecha",
+   "gira a la derecha",
+   "ve a la derecha"
+  ]
+ },
+ "quit": [
+  "deja de jugar",
+  "para el juego",
+  "quiero parar",
+  "termina el juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "nueva partida",
+  "desde el principio",
+  "de nuevo"
+ ],
+ "help": [
+  "ayuda",
+  "cómo se juega",
+  "qué tengo que hacer"
+ ],
+ "score": [
+  "marcador",
+  "cómo va el marcador",
+  "quién gana",
+  "el marcador"
+ ],
+ "faster": [
+  "más rápido",
+  "acelera"
+ ],
+ "slower": [
+  "más despacio",
+  "frena"
+ ],
+ "say": {
+  "intro": "¡Bienvenido a Estelas de luz! Conduces una moto de luz que deja un muro de luz detrás – y los robots también. Di izquierda o derecha para girar: la izquierda y la derecha de la moto. No choques con un muro ni con una estela, y di el giro un poco antes de llegar. El último que sigue rodando gana la ronda, y tres rondas ganan la partida.",
+  "welcome_back": "Bienvenido de nuevo a Estelas de luz.",
+  "ready": "¡Preparados, listos, ya!",
+  "round_start": "Ronda {round}.",
+  "round_you": "¡Has ganado la ronda!",
+  "round_bot": "{name} ha ganado la ronda.",
+  "round_draw": "Todos han chocado: empate.",
+  "won_you": "¡Son tres rondas: has ganado la partida! ¡Muy bien conducido!",
+  "won_bot": "{name} ha ganado tres rondas y la partida. ¡Inténtalo otra vez!",
+  "standing": "El marcador: {standing}.",
+  "again": "Di juega a Estelas de luz para volver a jugar.",
+  "help": "Di izquierda o derecha para girar: la izquierda y la derecha de la moto. Dilo un poco antes: los giros esperan en cola. Di izquierda izquierda para dar la vuelta. También puedes decir más rápido o más despacio, pausa, o deja de jugar.",
+  "bye": "Tu partida está guardada. Di juega a Estelas de luz para seguir.",
+  "faster": "Más rápido.",
+  "slower": "Más despacio.",
+  "warning": "¡Muro delante! Más sitio {side}.",
+  "side_left": "a la izquierda",
+  "side_right": "a la derecha",
+  "you": "Tú",
+  "and": "y",
+  "hud_round": "RONDA",
+  "hud_ready": "LISTOS",
+  "hud_pause": "PAUSA"
+ }
+}

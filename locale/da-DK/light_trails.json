@@ -1,0 +1,83 @@
+{
+ "title": "Lysspor",
+ "names": [
+  "lysspor",
+  "lys spor",
+  "lyscykler",
+  "lyscykelspillet"
+ ],
+ "bots": [
+  "Volt",
+  "Neon",
+  "Pixel"
+ ],
+ "turns": {
+  "left": [
+   "venstre",
+   "drej til venstre",
+   "drej venstre",
+   "til venstre"
+  ],
+  "right": [
+   "højre",
+   "drej til højre",
+   "drej højre",
+   "til højre"
+  ]
+ },
+ "quit": [
+  "stop spillet",
+  "stop med at spille",
+  "jeg vil stoppe",
+  "afslut spillet"
+ ],
+ "restart": [
+  "start forfra",
+  "forfra",
+  "nyt spil"
+ ],
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg gøre"
+ ],
+ "score": [
+  "stillingen",
+  "hvad står det",
+  "hvem fører",
+  "stilling"
+ ],
+ "faster": [
+  "hurtigere",
+  "skru op for farten"
+ ],
+ "slower": [
+  "langsommere",
+  "sænk farten"
+ ],
+ "say": {
+  "intro": "Velkommen til Lysspor! Du kører på en lyscykel, der trækker en mur af lys efter sig – og det gør robotterne også. Sig venstre eller højre for at dreje: cyklens eget venstre og højre. Kør ikke ind i en mur eller et spor, og sig drejet lidt før, du er der. Den sidste, der kører, vinder runden, og tre runder vinder spillet.",
+  "welcome_back": "Velkommen tilbage til Lysspor.",
+  "ready": "Klar, parat, kør!",
+  "round_start": "Runde {round}.",
+  "round_you": "Du vandt runden!",
+  "round_bot": "{name} vandt runden.",
+  "round_draw": "Alle kørte galt – uafgjort.",
+  "won_you": "Det var tre runder – du vandt spillet! Flot kørt!",
+  "won_bot": "{name} har vundet tre runder og spillet. Prøv igen!",
+  "standing": "Stillingen: {standing}.",
+  "again": "Sig spil Lysspor for at spille igen.",
+  "help": "Sig venstre eller højre for at dreje – cyklens eget venstre og højre. Sig det lidt før: drejene venter i kø. Sig venstre venstre for at vende om. Du kan også sige hurtigere eller langsommere, pause eller stop spillet.",
+  "bye": "Dit spil er gemt. Sig spil Lysspor for at fortsætte.",
+  "faster": "Hurtigere.",
+  "slower": "Langsommere.",
+  "warning": "Mur forude! Mest plads {side}.",
+  "side_left": "til venstre",
+  "side_right": "til højre",
+  "you": "Dig",
+  "and": "og",
+  "hud_round": "RUNDE",
+  "hud_ready": "KLAR",
+  "hud_pause": "PAUSE"
+ }
+}
