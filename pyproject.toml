@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-light-trails"
-version = "0.1.0a1"
+version = "0.1.0"
 description = "Light Trails: a light-bike game by voice - turn left and right in time, against one to three bots. It keeps on going. With pictures and music. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
