@@ -80,5 +80,19 @@
   "hud_round": "RONDA",
   "hud_ready": "PRONTOS",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "mostra as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_page": [
+  "Conduzes uma mota de luz que deixa uma parede de luz para trás, e os bots também.",
+  "Diz esquerda ou direita para virar: a esquerda e a direita da mota. Esquerda esquerda dá meia volta.",
+  "Diz a curva um pouco antes: as curvas esperam na fila.",
+  "Se bateres numa parede ou num rasto, ficas fora da ronda.",
+  "O último a andar ganha a ronda, e três rondas ganham o jogo.",
+  "Diz mais rápido, mais devagar ou pausa quando quiseres."
+ ]
 }

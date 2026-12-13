@@ -79,5 +79,19 @@
   "hud_round": "RONDA",
   "hud_ready": "LLESTOS",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_page": [
+  "Condueixes una moto de llum que deixa un mur de llum al darrere, i els bots també.",
+  "Digues esquerra o dreta per girar: l'esquerra i la dreta de la moto. Esquerra esquerra et fa mitja volta.",
+  "Digues el gir una mica abans: els girs esperen en cua.",
+  "Si xoques contra un mur o un rastre, quedes fora de la ronda.",
+  "L'últim que roda guanya la ronda, i tres rondes guanyen la partida.",
+  "Digues més ràpid, més a poc a poc o pausa quan vulguis."
+ ]
 }

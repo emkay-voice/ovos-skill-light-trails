@@ -80,5 +80,19 @@
   "hud_round": "ROLDA",
   "hud_ready": "LISTOS",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_page": [
+  "Conduces unha moto de luz que deixa un muro de luz detrás, e os bots tamén.",
+  "Di esquerda ou dereita para xirar: a esquerda e a dereita da moto. Esquerda esquerda dáche a volta.",
+  "Di o xiro un pouco antes: os xiros agardan na cola.",
+  "Se chocas contra un muro ou un rastro, quedas fóra da rolda.",
+  "O último que segue rodando gaña a rolda, e tres roldas gañan a partida.",
+  "Di máis rápido, máis amodo ou pausa cando queiras."
+ ]
 }

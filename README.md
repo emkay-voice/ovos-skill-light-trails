@@ -15,7 +15,7 @@ wall. The last one riding wins the round; three rounds win the game. Made for
 "play Light Trails"               "start Light Trails over"
 "left"  "right"  "turn left"      "left left"   (a U-turn)
 "faster"  "slower"                "what's the score?"
-"pause" ... "ready"               "help"
+"pause" ... "ready"               "help"   "show the rules"
 "stop playing"
 
 "spil Lysspor", "venstre", "højre", "venstre venstre", "hurtigere", "pause", "stop spillet"   (Danish)

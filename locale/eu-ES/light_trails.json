@@ -80,5 +80,18 @@
   "hud_round": "TXANDA",
   "hud_ready": "PREST",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_page": [
+  "Argizko moto bat gidatzen duzu, atzean argizko horma bat uzten duena; botek ere bai.",
+  "Esan ezkerrera edo eskuinera biratzeko: motoaren ezkerra eta eskuina. Ezkerrera ezkerrera buelta ematen dizu.",
+  "Esan bira lehentxeago: birak ilaran itxaroten dute.",
+  "Horma baten edo arrasto baten kontra jotzen baduzu, txandatik kanpo zaude.",
+  "Azkenik gidatzen jarraitzen duenak txanda irabazten du, eta hiru txandak jokoa.",
+  "Esan azkarrago, motelago edo pausa nahi duzunean."
+ ]
 }

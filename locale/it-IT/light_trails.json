@@ -79,5 +79,19 @@
   "hud_round": "ROUND",
   "hud_ready": "PRONTI",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_page": [
+  "Guidi una moto di luce che lascia dietro di sé un muro di luce, e anche i bot.",
+  "Di' sinistra o destra per girare: la sinistra e la destra della moto. Sinistra sinistra ti fa tornare indietro.",
+  "Di' la svolta un po' prima: le svolte aspettano in coda.",
+  "Se finisci contro un muro o una scia, sei fuori dal round.",
+  "L'ultimo che corre ancora vince il round, e tre round vincono la partita.",
+  "Di' più veloce, più piano o pausa quando vuoi."
+ ]
 }

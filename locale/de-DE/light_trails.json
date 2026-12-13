@@ -80,5 +80,19 @@
   "hud_round": "RUNDE",
   "hud_ready": "BEREIT",
   "hud_pause": "PAUSE"
- }
+ },
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_page": [
+  "Du fährst ein Lichtrad, das eine Wand aus Licht hinter sich lässt – die Bots auch.",
+  "Sag links oder rechts zum Abbiegen: links und rechts vom Rad aus. Links links dreht dich um.",
+  "Sag deine Kurve etwas früher: die Kurven warten in einer Reihe.",
+  "Fährst du in eine Wand oder eine Lichtspur, bist du raus aus der Runde.",
+  "Wer als Letzter noch fährt, gewinnt die Runde, und drei Runden gewinnen das Spiel.",
+  "Sag schneller, langsamer oder Pause, wann immer du willst."
+ ]
 }

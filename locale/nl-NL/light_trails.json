@@ -80,5 +80,19 @@
   "hud_round": "RONDE",
   "hud_ready": "KLAAR",
   "hud_pause": "PAUZE"
- }
+ },
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_page": [
+  "Je rijdt op een lichtfiets die een muur van licht achterlaat – en de bots ook.",
+  "Zeg links of rechts om af te slaan: links en rechts van de fiets zelf. Links links keert je om.",
+  "Zeg je bocht iets eerder: bochten wachten in een rij.",
+  "Rijd je tegen een muur of een lichtspoor, dan lig je uit de ronde.",
+  "Wie als laatste nog rijdt, wint de ronde, en drie rondes winnen het spel.",
+  "Zeg sneller, langzamer of pauze wanneer je wilt."
+ ]
 }

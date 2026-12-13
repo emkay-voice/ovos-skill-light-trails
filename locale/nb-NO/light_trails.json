@@ -80,5 +80,19 @@
   "hud_round": "RUNDE",
   "hud_ready": "KLAR",
   "hud_pause": "PAUSE"
- }
+ },
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene",
+  "regler"
+ ],
+ "rules_page": [
+  "Du kjører en lyssykkel som legger igjen en vegg av lys – og det gjør robotene også.",
+  "Si venstre eller høyre for å svinge: sykkelens egen venstre og høyre. Venstre venstre snur deg.",
+  "Si svingen litt tidlig: svingene venter i kø.",
+  "Kjører du inn i en vegg eller et lysspor, er du ute av runden.",
+  "Den siste som kjører, vinner runden, og tre runder vinner spillet.",
+  "Si fortere, saktere eller pause når du vil."
+ ]
 }

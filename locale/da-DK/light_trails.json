@@ -79,5 +79,19 @@
   "hud_round": "RUNDE",
   "hud_ready": "KLAR",
   "hud_pause": "PAUSE"
- }
+ },
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_page": [
+  "Du kører på en lyscykel, der efterlader en mur af lys – og det gør robotterne også.",
+  "Sig venstre eller højre for at dreje: cyklens eget venstre og højre. Venstre venstre vender dig om.",
+  "Sig dit drej lidt før: drejene venter i kø.",
+  "Kører du ind i en mur eller et lysspor, er du ude af runden.",
+  "Den sidste, der kører, vinder runden, og tre runder vinder spillet.",
+  "Sig hurtigere, langsommere eller pause, når du vil."
+ ]
 }

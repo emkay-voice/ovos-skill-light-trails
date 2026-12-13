@@ -80,5 +80,19 @@
   "hud_round": "RONDA",
   "hud_ready": "LISTOS",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "enseña las reglas",
+  "cuáles son las reglas",
+  "las reglas",
+  "reglas"
+ ],
+ "rules_page": [
+  "Conduces una moto de luz que deja un muro de luz detrás, y los bots también.",
+  "Di izquierda o derecha para girar: la izquierda y la derecha de la moto. Izquierda izquierda te da la vuelta.",
+  "Di tu giro un poco antes: los giros esperan en cola.",
+  "Si chocas contra un muro o una estela, quedas fuera de la ronda.",
+  "El último que sigue rodando gana la ronda, y tres rondas ganan la partida.",
+  "Di más rápido, más despacio o pausa cuando quieras."
+ ]
 }

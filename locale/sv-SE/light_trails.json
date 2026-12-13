@@ -79,5 +79,19 @@
   "hud_round": "RUNDA",
   "hud_ready": "KLAR",
   "hud_pause": "PAUS"
- }
+ },
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_page": [
+  "Du kör en ljuscykel som lämnar en vägg av ljus efter sig – och det gör robotarna också.",
+  "Säg vänster eller höger för att svänga: cykelns egen vänster och höger. Vänster vänster vänder dig.",
+  "Säg svängen lite tidigt: svängarna väntar i kö.",
+  "Kör du in i en vägg eller ett ljusspår är du ute ur rundan.",
+  "Den sista som kör vinner rundan, och tre rundor vinner spelet.",
+  "Säg snabbare, långsammare eller paus när du vill."
+ ]
 }

@@ -136,3 +136,14 @@ def test_background_music_is_low_and_steady(skill):
     skill.handle_play(say("play light trails"))
     time.sleep(0.2)
     assert played == []
+
+
+def test_show_the_rules(skill):
+    """Like the board games: the rules as a page of their own, read aloud - the bikes hold still until "ready"."""
+    skill.handle_play(say("play light trails"))
+    image = skill.gui["image"]
+    heard(skill, "show the rules")
+    assert skill.paused and skill.gui["image"] != image
+    assert any(text.startswith("You ride a light bike") for text in skill.said)
+    heard(skill, "ready")
+    assert not skill.paused

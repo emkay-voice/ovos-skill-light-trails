@@ -80,5 +80,19 @@
   "hud_round": "RODADA",
   "hud_ready": "PRONTOS",
   "hud_pause": "PAUSA"
- }
+ },
+ "rules_q": [
+  "mostre as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_page": [
+  "Você pilota uma moto de luz que deixa uma parede de luz para trás, e os bots também.",
+  "Diga esquerda ou direita para virar: a esquerda e a direita da moto. Esquerda esquerda dá meia volta.",
+  "Diga a curva um pouco antes: as curvas esperam na fila.",
+  "Se bater numa parede ou num rastro, você está fora da rodada.",
+  "O último a continuar andando ganha a rodada, e três rodadas ganham o jogo.",
+  "Diga mais rápido, mais devagar ou pausa quando quiser."
+ ]
 }

@@ -81,5 +81,19 @@
   "hud_round": "ROUND",
   "hud_ready": "READY",
   "hud_pause": "PAUSE"
- }
+ },
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_page": [
+  "You ride a light bike that leaves a wall of light behind it - and so do the bots.",
+  "Say left or right to turn: the bike's own left and right. Left left turns you around.",
+  "Say your turn a little early: turns wait in a queue.",
+  "Ride into a wall or a trail, and you are out of the round.",
+  "The last one riding wins the round, and three rounds win the game.",
+  "Say faster, slower or pause whenever you like."
+ ]
 }

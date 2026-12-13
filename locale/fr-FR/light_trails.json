@@ -79,5 +79,19 @@
   "hud_round": "MANCHE",
   "hud_ready": "PRÊT",
   "hud_pause": "PAUSE"
- }
+ },
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_page": [
+  "Tu pilotes une moto de lumière qui laisse un mur de lumière derrière elle – les robots aussi.",
+  "Dis gauche ou droite pour tourner : la gauche et la droite de la moto. Gauche gauche te fait faire demi-tour.",
+  "Dis ton virage un peu en avance : les virages attendent dans une file.",
+  "Si tu fonces dans un mur ou une traînée, tu es éliminé de la manche.",
+  "Le dernier qui roule gagne la manche, et trois manches gagnent la partie.",
+  "Dis plus vite, moins vite ou pause quand tu veux."
+ ]
 }
