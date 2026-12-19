@@ -1,0 +1,38 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.common_play.player.state:
+    when: the game is over – tells OCP, so "next", "pause" and "play" are its own again
+    data: '{state}'
+  ovos.jamband.background.start:
+    when: asks the jam band for background music
+  ovos.jamband.background.stop:
+    when: stops the jam band's background music
+    data: '{finish}'
+  ovos.phal.sensor.get:
+    when: at start – which way the screen stands, to draw the game for it
+    data: '{sensor_ids: [screen_orientation]}'
+  ovos.sync.get:
+    when: A game saved on another of your devices, if a sync plugin answers (ovos.sync.get)
+    data: '{key, ns}'
+  ovos.sync.set:
+    when: saves a value with My Emkay (ovos-PHAL-plugin-sync), so the user's other Emkays have it too
+    data: '{key, ns, value}'
+listens:
+  ovos.jamband.background.start.response:
+    does: 'the jam band''s answer: whether background music started'
+  ovos.light_trails.reset:
+    does: 'control panel: ends the game on now and forgets the saved one'
+  ovos.light_trails.start:
+    does: 'control panel: starts a game'
+  ovos.light_trails.status:
+    does: 'control panel: the game on now, or the saved one'
+  ovos.light_trails.stop:
+    does: 'control panel: stops the game'
+  ovos.phal.sensor:
+    does: draws the game again when the screen is turned (screen_orientation)
+  ovos.phal.sensor.get.response:
+    does: 'the answer: the sensor values asked for'
+  ovos.sync.get.response:
+    does: 'the answer: a value saved on another of the user''s devices (My Emkay)'
