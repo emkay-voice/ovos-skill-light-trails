@@ -3,7 +3,7 @@ import json
 
 from ovos_bus_client.message import Message
 
-from conftest import ROOT, sent
+from conftest import LANGS, ROOT, sent
 
 
 def say(text):
@@ -108,7 +108,7 @@ def test_the_control_panel_page(skill):
     page = json.loads((ROOT / "controlpanel.json").read_text())
     assert page["bus"] == "ovos.light_trails." and (ROOT / page["icon"]).exists()
     wanted = {v for v in json.dumps(page).split('"') if v.startswith("light_trails.")}
-    for lang in [d.name for d in (ROOT / "locale").iterdir()]:
+    for lang in LANGS:
         texts = json.loads((ROOT / "locale" / lang / "controlpanel.json").read_text())
         assert wanted <= set(texts), (lang, wanted - set(texts))
     answers = []
