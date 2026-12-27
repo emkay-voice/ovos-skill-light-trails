@@ -68,16 +68,36 @@ rounds. It is background music: low, and never turned down while the game speaks
 ## Settings
 
 In the control panel (*Light Trails*, under Games): the score of the game on now or the saved one,
-play on the device, start over, stop – and:
+play on the device, start over, stop, and change the settings below.
 
-- **Speed** – slow, **normal** or fast.
-- **Bots** – 1, **2** or 3, and **how good they are**: easy (they only look one square ahead),
-  **normal** (they look for room) or hard (they also try to cut in ahead of you).
-- **Show pictures** – on. **Say when a wall is near** – off (for a device without a screen).
-- **Music from the jam band** – on, at **20 %**.
-- **Music while you ride** (`listen_during_music`, on): your turns are heard over the music. Turn
-  it off on a device that hears its own music as words (no echo cancellation) – then the game is quiet.
-- **Layout** – `auto` (as the screen stands), `portrait` or `landscape`.
+## Without the control panel
+
+The settings are in `~/.config/mycroft/skills/ovos-skill-light-trails.emkay-voice/settings.json`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `speed` | `"normal"` | `"slow"`, `"normal"` or `"fast"`. Slow suits a device that is slow to hear what is said |
+| `bots` | `2` | How many bots you ride against: 1, 2 or 3 |
+| `level` | `"normal"` | How good the bots are: `"easy"` (they look one square ahead), `"normal"` (they look for room) or `"hard"` (they also try to cut in ahead of you) |
+| `pictures` | `true` | Show pictures on the screen |
+| `spoken_warnings` | `false` | Say when a wall is near, and where there is room: for a device without a screen |
+| `music` | `true` | Background music from the [jam band](https://github.com/emkay-voice/ovos-skill-jamband) |
+| `music_volume` | `20` | How loud the music is, 5–100 |
+| `listen_during_music` | `true` | Play the music while you play; your ways are heard over it. Turn it off on a device that hears its own music as words, and the game is quiet |
+| `layout` | `"auto"` | `"auto"` (as the screen stands), `"portrait"` or `"landscape"` |
+
+For example, to begin gently:
+
+```json
+{
+  "speed": "slow",
+  "bots": 1,
+  "level": "easy"
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your lines inside its `{ }` and keep
+the rest. Changes work from the next game.
 
 ## For developers
 
